@@ -1,0 +1,21 @@
+{
+  "glm": {
+    "name": "GLM4.7",
+    "apiUrl": "https://open.bigmodel.cn/api/paas/v4/chat/completions",
+    "model": "glm-4-plus",
+    "apiKey": ""
+  },
+  "minimax": {
+    "name": "MiniMax",
+    "apiUrl": "https://api.minimax.chat/v1/text/chatcompletion_v2",
+    "model": "abab6.5s-chat",
+    "apiKey": "",
+    "groupId": ""
+  },
+  "anthropic": {
+    "name": "通义千问",
+    "apiUrl": "https://coding.dashscope.aliyuncs.com/apps/anthropic/v1/messages",
+    "model": "qwen3.5-plus",
+    "apiKey": ""
+  }
+}
