@@ -189,30 +189,6 @@ const formattedAnalysis = computed(() => marked.parse(aiAnalysis.value))
 
 ---
 
-## ⚙️ AI 模型配置
-
-| 模型 | API 地址 | 默认模型 |
-|------|----------|----------|
-| 智谱 GLM | https://open.bigmodel.cn/api/paas/v4/chat/completions | glm-4-plus |
-| Minimax | https://api.minimax.chat/v1/text/chatcompletion_v2 | abab6.5s-chat |
-| 通义千问 | https://coding.dashscope.aliyuncs.com/apps/anthropic/v1/messages | qwen3.5-plus |
-
-### 获取 API Key
-
-1. **智谱 GLM**：访问 https://open.bigmodel.cn 注册并创建 API Key
-2. **Minimax**：访问 https://api.minimax.chat 注册并获取 API Key 和 Group ID
-3. **通义千问**：访问 https://dashscope.console.aliyun.com 获取 API Key
-
----
-
-## 📝 开发心得
-
-1. **Claude Code 真的快** - 从零到可用只需半小时
-2. **多模型兼容要注意响应格式** - 每家 API 的响应结构都不同
-3. **传统命理 + AI 挺有意思** - 排盘是确定规则，AI 提供个性化解读
-
----
-
 ## ⚠️ 免责声明
 
 - 本应用仅供娱乐和文化学习使用
@@ -224,8 +200,5 @@ const formattedAnalysis = computed(() => marked.parse(aiAnalysis.value))
 
 ## 📄 License
 
-MIT
+[MIT License](LICENSE)
 
----
-
-*Built with ❤️ using Claude Code*
